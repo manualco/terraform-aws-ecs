@@ -15,7 +15,7 @@ on:
 jobs:
   release:
     name: Release
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2404
     # Skip running release workflow on forks
     if: github.repository_owner == 'terraform-aws-modules'
     steps:
